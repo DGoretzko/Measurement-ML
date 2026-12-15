@@ -132,34 +132,34 @@ Short CV:
 
 \
 
-<!-- ### Dr. Björn Siepe -->
+### Dr. Björn Siepe
 
-<!-- ::::: columns -->
-<!-- ::: {.column width="30%"} -->
-<!-- ![](Figures/bjoern.jpg){width="80%"}\ -->
+::::: columns
+::: {.column width="30%"}
+![](Figures/bjoern.jpg){width="80%"}\
 
-<!-- [siepe\@psych.uni-frankfurt.de](mailto:siepe@psych.uni-frankfurt.de){.email}\ -->
+[siepe\@psych.uni-frankfurt.de](mailto:siepe@psych.uni-frankfurt.de){.email}\
 
-<!-- [Google Scholar](https://scholar.google.de/citations?user=7hZZigQAAAAJ&hl=de&oi=ao)\ -->
+[Google Scholar](https://scholar.google.de/citations?user=7hZZigQAAAAJ&hl=de&oi=ao)\
 
-<!-- [University Homepage]() -->
+[University Homepage]()
 
-<!-- [Personal Website](https://bsiepe.github.io/) -->
-<!-- ::: -->
+[Personal Website](https://bsiepe.github.io/)
+:::
 
-<!-- ::: {.column width="70%"} -->
-<!-- **Post-doctoral Researcher at Goethe University Frankfurt**\ -->
+::: {.column width="70%"}
+**Post-doctoral Researcher at Goethe University Frankfurt**\
 
-<!-- Short CV: -->
+Short CV:
 
-<!-- - Since 12/2026: Postdoctoral Researcher in Psychological Methods (with a Focus on Methods for Psychotherapy Research) at Goethe University Frankfurt -->
-<!-- - Since 12/2026: PI in own DFG Project "Empirisches Benchmarking von Zeitreihenmodellen in der Psychologie: Eine Grundlage für personalisierte Vorhersagen" (SI 3629/1-1) -->
-<!-- - 2026: PhD in Psychological Methods (Marburg University) -->
-<!-- - 2022: M.Sc. Psychology (Goethe University Frankfurt) -->
-<!-- - 2020: B.Sc. Psychology (Heidelberg University) -->
-<!-- - 2017: B.Sc. Economics (Heidelberg University) -->
-<!-- ::: -->
-<!-- ::::: -->
+- Since 12/2026: Postdoctoral Researcher in Psychological Methods (with a Focus on Methods for Psychotherapy Research) at Goethe University Frankfurt
+- Since 12/2026: PI in own DFG Project "Empirisches Benchmarking von Zeitreihenmodellen in der Psychologie: Eine Grundlage für personalisierte Vorhersagen" (SI 3629/1-1)
+- 2026: PhD in Psychological Methods (Marburg University)
+- 2022: M.Sc. Psychology (Goethe University Frankfurt)
+- 2020: B.Sc. Psychology (Heidelberg University)
+- 2017: B.Sc. Economics (Heidelberg University)
+:::
+:::::
 
 ## Doctoral Researchers
 
