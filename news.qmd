@@ -4,6 +4,13 @@ title: "News and Upcoming Events"
 
 ## Workshops & Talks
 
+
+**GESIS Summer School in Survey Methodology: Week-long Workshop on Latent Variable Modeling**
+
+From August 2 to August 6 2027, Melanie and Tizian will teach a workshop on latent variable modeling in the context of survey research at the *GESIS Summer School in Survey Methodology* in Cologne. More information can be found on the [website](https://www.gesis.org/en/gesis-training/what-we-offer/summer-school-in-survey-methodology) of GESIS.
+
+\
+
 **Invited Talk at the Webinar Series of the Structural Equation Modeling and Multilevel Modeling (SEM-MLM) Special Interest Group of the American Educational Research Association (AERA).**
 
 As part of the newly launched *SEM-MLM SIG Webinar Series*, David will give a talk titled "New Perspectives on Measurement Invariance – From a Causal Lense to Effect Size Measures" on November 6 (12:00 PM EST). This webinar is open to anyone who is interested, including SIG members and nonmembers ([Registration Link](https://vcu.zoom.us/meeting/register/3Q2PVFT7RFG22QEs6guXIg)).
