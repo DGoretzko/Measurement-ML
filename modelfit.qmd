@@ -6,8 +6,9 @@ In this DFG-funded project (*Detection and Classification of Misspecifications i
 
 The ML tools are already applicable as open-access R implementations, bundled in the R package `semml` (available on CRAN soon).
 
-[![](Figures/semml_logo_vector.svg){fig-align="center" width=200}](https://github.com/Mevipa/semml)
+[![](Figures/semml_logo_vector.svg){fig-align="center" width="200"}](https://github.com/Mevipa/semml)
 
+te
 
 **Selected Publications and Preprints:**
 

@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>A New Perspective on Measurement Invariance – </title>
+<title>Measurement Invariance – </title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -145,15 +145,22 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#a-new-perspective-on-measurement-invariance" id="toc-a-new-perspective-on-measurement-invariance" class="nav-link active" data-scroll-target="#a-new-perspective-on-measurement-invariance">A New Perspective on Measurement Invariance</a></li>
+  <li><a href="#amounts-of-measurement-non-invariance" id="toc-amounts-of-measurement-non-invariance" class="nav-link" data-scroll-target="#amounts-of-measurement-non-invariance">Amounts of Measurement Non-Invariance</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">A New Perspective on Measurement Invariance</h1>
+<h1 class="title">Measurement Invariance</h1>
 </div>
 
 
@@ -170,11 +177,22 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="a-new-perspective-on-measurement-invariance" class="level2">
+<h2 class="anchored" data-anchor-id="a-new-perspective-on-measurement-invariance">A New Perspective on Measurement Invariance</h2>
 <p>In this project, we develop new data-driven methods to a) investigate measurement invariance more holistically (i.e., with regard to many covariates and without constraining the analysis model too much), b) address measurement invariance at the early stages of scale development, c) inform a causal perspective on measurement, and d) ultimately make psychological measurements more robust and generalizable.</p>
 <div id="fig1" style="text-align:center;">
 <p><img src="Figures/egatree.png" class="img-fluid"><br>
 </p>
 <p><em>Figure 1:</em> Visualization of the new EGA trees approach that can be used to identify differences in the latent dimensionality as the cause of configural non-invariance.</p>
+</div>
+</section>
+<section id="amounts-of-measurement-non-invariance" class="level2">
+<h2 class="anchored" data-anchor-id="amounts-of-measurement-non-invariance">Amounts of Measurement Non-Invariance</h2>
+<p>We have developed a model-agnostic taxonomy for effect size measures of both Measurement Non-Invariance (MNI) and Differential Item/Test Functioning (DIF/DTF). We implemented item- and test-level effect size measures of MNI in R — along with a lavaan wrapper — in the package <code>MNIeffect</code>.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="https://github.com/TiziSchuh/MNIeffect"><img src="Figures/MNIeffect.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" width="200"></a></p>
+</figure>
 </div>
 <p><strong>Selected Publications and Preprints:</strong></p>
 <p>Sterner, P., &amp; Goretzko, D. (2024) Exploratory Factor Analysis Trees: Evaluating Measurement Invariance Between Multiple Covariates. Structural Equation Modeling: A Multidisciplinary Journal. <a href="https://doi.org/10.1080/10705511.2023.2188573" class="uri">https://doi.org/10.1080/10705511.2023.2188573</a></p>
@@ -189,6 +207,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Schuhbeck, T. M. B., Partsch, M. V., Sterner, P., &amp; Goretzko, D. (under review). Effect-Based Assessments of Intergroup Comparability–The Practical Impact of Measurement Non-Invariance &amp; Differential Item Functioning on Psychological Tests and Scales. <a href="https://osf.io/download/sjtp3/" class="uri">https://osf.io/download/sjtp3/</a></p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

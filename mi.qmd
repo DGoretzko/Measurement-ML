@@ -1,6 +1,11 @@
+
 ---
-title: "A New Perspective on Measurement Invariance"
+title: "Measurement Invariance"
 ---
+
+
+## A New Perspective on Measurement Invariance
+
 
 In this project, we develop new data-driven methods to a) investigate measurement invariance more holistically (i.e., with regard to many covariates and without constraining the analysis model too much), b) address measurement invariance at the early stages of scale development, c) inform a causal perspective on measurement, and d) ultimately make psychological measurements more robust and generalizable.
 
@@ -9,6 +14,18 @@ In this project, we develop new data-driven methods to a) investigate measuremen
 
 *Figure 1:* Visualization of the new EGA trees approach that can be used to identify differences in the latent dimensionality as the cause of configural non-invariance.
 :::
+
+
+
+## Amounts of Measurement Non-Invariance
+
+We have developed a model-agnostic taxonomy for effect size measures of both Measurement Non-Invariance (MNI) and Differential Item/Test Functioning (DIF/DTF).
+We implemented item- and test-level effect size measures of MNI in R --- along with a lavaan wrapper --- in the package `MNIeffect`.
+
+[![](Figures/MNIeffect.svg){fig-align="center" width="200"}](https://github.com/TiziSchuh/MNIeffect)
+
+
+
 
 **Selected Publications and Preprints:**
 
