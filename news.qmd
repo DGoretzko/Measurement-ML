@@ -2,13 +2,17 @@
 title: "News and Upcoming Events"
 ---
 
-## Workshops & Talks
+
+## Announcements
 
 **We are Excited to Announce that <u>Dr. Björn Siepe</u> has Joined Our Lab!**
 
 Dr. Björn Riepe is postdoctoral researcher at Goethe University Frankfurt and principal investigator of a DFG project on empirical benchmarking of time series models in psychology. His research deals with how much we can learn about psychological processes in daily life from intensive longitudinal data, and how we know which statistical methods work well.
 
-\
+
+
+## Workshops & Talks
+
 
 **GESIS Summer School in Survey Methodology: Week-long Workshop on Latent Variable Modeling**
 
