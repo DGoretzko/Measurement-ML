@@ -4,11 +4,10 @@ title: "Detection and Classification of Misspecifications in Structural Equation
 
 In this DFG-funded project (*Detection and Classification of Misspecifications in Structural Equation Modeling using Machine Learning*, DFG GO 3499/1-1), modern approaches from computational statistics such as machine learning and meta-heuristic optimization algorithms are used to develop novel methods for detecting and classifying misspecifications in structural equation models as well as automatically re-specifying measurement models in a fully data-driven manner. By integrating various nuisance parameters (e.g., sample and model size) as features in the prediction model, the new approach promises to consider their interactions with model fit indices. Accordingly, the ML-based model fit evaluation addresses shortcomings in the current practice that often relies on simple rules of thumb combining fixed cutoffs and model fit indices.
 
-::: {#fig1 style="text-align:center;"}
-![](Figures/DALLE_forest.png)\
+The ML tools are already applicable as open-access R implementations, bundled in the R package `semml` (available on CRAN soon).
 
-*Figure 1:* Abstract visualization of a tree-based ML approach taking different nuisance parameters into account when identifying model misspecifications in SEM. Created with DALL-E.
-:::
+[![](Figures/semml_logo_vector.svg){fig-align="center" width=200}](https://github.com/Mevipa/semml)
+
 
 **Selected Publications and Preprints:**
 
@@ -23,4 +22,3 @@ Goretzko, D., & Partsch, M. V. (2025). Predicting measurement model misfit with 
 Partsch, M. V., & Goretzko, D. (2025). A Machine Learning Pipeline to Classify the Type and Severity of Misspecifications in Latent Measurement Models. Preprint at <https://doi.org/10.31234/osf.io/84ftk_v1>.
 
 Goretzko, D., & Wetzel, E. (2026). Stop Using Fixed Cutoffs to Evaluate Latent Variable Models! European Journal of Psychological Assessment. <https://doi.org/10.1027/1015-5759/a000943>
-

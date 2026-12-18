@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -39,10 +42,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a0f9fd0d421825b736dc1bbcbcba2219.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-445b8638c3d06994fee0907d791121c4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -83,7 +86,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title"><img src=".\Figures/MeasurementMachineLearningLab.png" class="img-fluid" width="150"></span>
+    <span class="navbar-title"><img src="./Figures/MeasurementMachineLearningLab.png" class="img-fluid" width="150"></span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -120,6 +123,10 @@ ul.task-list li input[type="checkbox"] {
         <li>
     <a class="dropdown-item" href="./ml.html">
  <span class="dropdown-text">ML in Psychology</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./net.html">
+ <span class="dropdown-text">Multimodal Idiographic Networks</span></a>
   </li>  
     </ul>
   </li>
@@ -164,10 +171,11 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>In this DFG-funded project (<em>Detection and Classification of Misspecifications in Structural Equation Modeling using Machine Learning</em>, DFG GO 3499/1-1), modern approaches from computational statistics such as machine learning and meta-heuristic optimization algorithms are used to develop novel methods for detecting and classifying misspecifications in structural equation models as well as automatically re-specifying measurement models in a fully data-driven manner. By integrating various nuisance parameters (e.g., sample and model size) as features in the prediction model, the new approach promises to consider their interactions with model fit indices. Accordingly, the ML-based model fit evaluation addresses shortcomings in the current practice that often relies on simple rules of thumb combining fixed cutoffs and model fit indices.</p>
-<div id="fig1" style="text-align:center;">
-<p><img src="Figures/DALLE_forest.png" class="img-fluid"><br>
-</p>
-<p><em>Figure 1:</em> Abstract visualization of a tree-based ML approach taking different nuisance parameters into account when identifying model misspecifications in SEM. Created with DALL-E.</p>
+<p>The ML tools are already applicable as open-access R implementations, bundled in the R package <code>semml</code> (available on CRAN soon).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="https://github.com/Mevipa/semml"><img src="Figures/semml_logo_vector.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" width="200"></a></p>
+</figure>
 </div>
 <p><strong>Selected Publications and Preprints:</strong></p>
 <p>Goretzko, D., Siemund, K., &amp; Sterner, P. (2024). Evaluating Model Fit of Measurement Models in Confirmatory Factor Analysis. Educational and Psychological Measurement. <a href="https://doi.org/10.1177/00131644231163813" class="uri">https://doi.org/10.1177/00131644231163813</a></p>
@@ -595,7 +603,7 @@ ul.task-list li input[type="checkbox"] {
 <p><a href="./index.html">Measurement and Machine Learning Lab</a></p>
 </div>
     <div class="nav-footer-right">
-<p><img src=".\Figures/MMLLab.png" class="img-fluid" width="70"></p>
+<p><img src="./Figures/MMLLab.png" class="img-fluid" width="70"></p>
 </div>
   </div>
 </footer>
